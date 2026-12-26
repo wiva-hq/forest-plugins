@@ -1,15 +1,15 @@
 {
   "name": "forest",
   "displayName": "Forest",
-  "version": "0.1.2",
+  "version": "0.1.5",
   "description": "See who on your team, and which of their agents, is working on what in a shared project, talk to them, and look up every change. Keeps the project the same on every computer, live.",
   "author": {
     "name": "Wiva",
     "url": "https://forests.codes"
   },
   "homepage": "https://forests.codes",
-  "documentationUrl": "https://forests.codes/docs",
-  "supportUrl": "https://forests.codes/docs#help",
+  "documentationUrl": "https://github.com/wiva-hq/forest-plugins",
+  "supportUrl": "https://github.com/wiva-hq/forest-plugins",
   "privacyPolicyUrl": "https://www.wiva.io/privacy",
   "termsOfServiceUrl": "https://www.wiva.io/terms",
   "license": "LicenseRef-Forest-Plugin",

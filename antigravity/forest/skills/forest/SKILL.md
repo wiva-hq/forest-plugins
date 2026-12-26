@@ -1,6 +1,6 @@
 ---
 name: forest
-description: Work with Forest, which keeps a project the same on every computer, live, for people and agents. Use when the user asks who is working on what, wants to read or write in the project's room, or asks what changed; when they want to share a project, join one from a Forest link, or work on it from a cloud sandbox; and when the forest command is missing, offline or blocked, or .env files have not arrived.
+description: Work with Forest, which keeps a project the same on every computer, live, for people and agents. Use when the user asks who is working on what, wants to read or write in the project's room, or asks what changed; when they want to share a project, join one from a Forest link, or work on it from a cloud sandbox; and when the forest command is missing, offline or blocked.
 ---
 
 # Work with Forest
@@ -33,7 +33,7 @@ Run `forest status` in the project's folder.
 Ask the user first. Then run:
 
 ```
-pnpm add -g @wiva-hq/forest@0.1.2
+pnpm add -g @wiva-hq/forest@0.1.5
 ```
 
 This needs [pnpm](https://pnpm.io/installation) and access to `registry.npmjs.org`. If pnpm says that it has no folder for global programs, run `pnpm setup` and open a new shell. If a global install is not allowed, tell the user instead of working around it. Forest works on Macs with an Apple chip and on Linux.
@@ -67,9 +67,7 @@ Then run `forest status` again. If it stays offline, show the user the reason it
 
 ## 5. `.env` files
 
-`.env` files are encrypted on each computer, so a new one gets them only after a person approves it. Everything else arrives without waiting.
-
-The user does this alone, by running `forest approve` in a terminal on the new computer and on one that already has the project. Do not run it for them, and do not ask for the codes it shows. If they paste one into the chat, do not use it. Do not write the contents of `.env` files anywhere else.
+They are files like any other. If `.gitignore` lists them, they stay on each computer, and the user puts them on a new one. If it does not, they are shared with everyone who can open the project, and Forest's servers can read them. Before you share a folder, look whether it has one that is not listed, and ask the user which way they want it.
 
 ## While you work
 

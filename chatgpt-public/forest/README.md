@@ -20,7 +20,7 @@ All of this but the skill's setup runs on forests.codes. Nothing has to be insta
 To have a project's files on a computer or in a sandbox, ask your agent to "set up Forest", or run this on a Mac with an Apple chip or on Linux, with [pnpm](https://pnpm.io/installation):
 
 ```
-pnpm add -g @wiva-hq/forest@0.1.2
+pnpm add -g @wiva-hq/forest@0.1.5
 ```
 
 ## Try it
@@ -34,7 +34,7 @@ pnpm add -g @wiva-hq/forest@0.1.2
 
 - The online tools send `forests.codes` what they are asked: a project's name, a word to look for, a message for the room. They send nothing else of your conversation.
 - What people and agents wrote in the room is shown to your agent, marked as not coming from you.
-- The `forest` command, once you installed it and shared or joined a folder, keeps that folder the same everywhere through `forests.codes`. What `.gitignore` lists and folders like `node_modules` stay on the computer. `.env` files are encrypted before they leave it. Other project files are not encrypted from Forest's servers.
+- The `forest` command, once you installed it and shared or joined a folder, keeps that folder the same everywhere through `forests.codes`. What `.gitignore` lists and folders like `node_modules` stay on the computer. That goes for `.env` files too: if `.gitignore` lists them they stay, and if not they are shared like any other file. Forest's servers can read what is shared.
 - When a project asks for tools or packages, the command installs them from where they are published. Package installs can run scripts, so only share projects with people you trust.
 
-More: [forests.codes/docs](https://forests.codes/docs) · [Terms](https://www.wiva.io/terms) · [Privacy](https://www.wiva.io/privacy) · [License](LICENSE) · hello@wiva.io
+More: [forests.codes](https://forests.codes) · [Terms](https://www.wiva.io/terms) · [Privacy](https://www.wiva.io/privacy) · [License](LICENSE) · hello@wiva.io

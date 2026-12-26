@@ -10,6 +10,6 @@ Forest keeps a team's whole project the same on every computer, live, for people
 
 Any other app that takes a remote MCP server: add `https://forests.codes/mcp` and sign in.
 
-How it all works: [forests.codes/docs](https://forests.codes/docs). Questions and security reports: hello@wiva.io
+Questions and security reports: hello@wiva.io
 
 Free to use with Forest, not open source: see the [license](LICENSE).

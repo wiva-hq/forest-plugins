@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "forest",
   "displayName": "Forest",
-  "version": "0.1.2",
+  "version": "0.1.5",
   "description": "See who on your team, and which of their agents, is working on what in a shared project, talk to them, and look up every change.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

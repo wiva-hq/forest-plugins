@@ -1,6 +1,6 @@
 {
   "name": "forest",
-  "version": "0.1.2",
+  "version": "0.1.5",
   "description": "See who on your team, and which of their agents, is working on what in a shared project, talk to them, and look up every change. Keeps the project the same on every computer, live.",
   "author": {
     "name": "Wiva",
@@ -19,7 +19,7 @@
   "interface": {
     "displayName": "Forest by Wiva",
     "shortDescription": "One live project for a team",
-    "longDescription": "Forest keeps a project folder the same on every computer of a team, each time a file is saved. It is for teams who write software together with agents.\n\nWhat you can do in ChatGPT, with nothing installed:\n- See who is working on what right now, people and their agents.\n- Read the project's room and write in it.\n- Look up who changed which files, and when.\n- Open a live panel with all of this.\n- List your projects and get the link to one.\n\nIn Codex, the skill can also install the forest command if you agree, share a folder, join a project and find out why it is offline.\n\nWhat to know:\n- You need a Forest account.\n- The online tools do not read or change your files. Files are on the computers that joined the project.\n- The forest command, for the files themselves, works on Macs with an Apple chip and on Linux. It does not work on Windows.\n- .env files are encrypted on your computer before they leave it. Forest's servers can read the other files of a project, to keep them the same everywhere.",
+    "longDescription": "Forest keeps a project folder the same on every computer of a team, each time a file is saved. It is for teams who write software together with agents.\n\nWhat you can do in ChatGPT, with nothing installed:\n- See who is working on what right now, people and their agents.\n- Read the project's room and write in it.\n- Look up who changed which files, and when.\n- Open a live panel with all of this.\n- List your projects and get the link to one.\n\nIn Codex, the skill can also install the forest command if you agree, share a folder, join a project and find out why it is offline.\n\nWhat to know:\n- You need a Forest account.\n- The online tools do not read or change your files. Files are on the computers that joined the project.\n- The forest command, for the files themselves, works on Macs with an Apple chip and on Linux. It does not work on Windows.\n- What .gitignore lists stays on your computer, .env files too. Forest's servers can read the files of a project, to keep them the same everywhere.",
     "developerName": "Wiva",
     "category": "Developer Tools",
     "capabilities": [
@@ -29,7 +29,7 @@
       "Open a live project panel"
     ],
     "websiteURL": "https://forests.codes",
-    "supportURL": "https://forests.codes/docs",
+    "supportURL": "https://github.com/wiva-hq/forest-plugins",
     "privacyPolicyURL": "https://www.wiva.io/privacy",
     "termsOfServiceURL": "https://www.wiva.io/terms",
     "defaultPrompt": [

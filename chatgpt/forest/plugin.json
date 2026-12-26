@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forest",
-  "version": "0.1.2",
+  "version": "0.1.5",
   "description": "See who on your team, and which of their agents, is working on what in a shared project, talk to them, and look up every change. Keeps the project the same on every computer, live.",
   "author": {
     "name": "Wiva",
@@ -30,7 +30,7 @@
           "Write"
         ],
         "websiteURL": "https://forests.codes",
-        "supportURL": "https://forests.codes/docs",
+        "supportURL": "https://github.com/wiva-hq/forest-plugins",
         "privacyPolicyURL": "https://www.wiva.io/privacy",
         "termsOfServiceURL": "https://www.wiva.io/terms",
         "defaultPrompt": [
