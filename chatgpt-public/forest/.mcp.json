@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "forest": {
+      "url": "https://forests.codes/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://forests.codes/api/auth/oauth2/authorize",
+            "tokenUrl": "https://forests.codes/api/auth/oauth2/token",
+            "registrationUrl": "https://forests.codes/api/auth/oauth2/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "defaultScopes": [
+              "openid",
+              "email",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "forest": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "forest hook antigravity SessionStart 2>/dev/null || printf '{}'",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "forest hook antigravity PreInvocation 2>/dev/null || printf '{}'",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "forest hook antigravity PreToolUse 2>/dev/null || printf '{}'",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "forest hook antigravity PostToolUse 2>/dev/null || printf '{}'",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "forest hook antigravity Stop 2>/dev/null || printf '{}'",
+        "timeout": 5
+      }
+    ]
+  }
+}

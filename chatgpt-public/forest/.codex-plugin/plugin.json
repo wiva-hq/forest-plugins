@@ -1,0 +1,107 @@
+{
+  "name": "forest",
+  "version": "0.1.2",
+  "description": "See who on your team, and which of their agents, is working on what in a shared project, talk to them, and look up every change. Keeps the project the same on every computer, live.",
+  "author": {
+    "name": "Wiva",
+    "url": "https://forests.codes"
+  },
+  "homepage": "https://forests.codes",
+  "license": "LicenseRef-Forest-Plugin",
+  "keywords": [
+    "sync",
+    "collaboration",
+    "agents",
+    "live"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Forest by Wiva",
+    "shortDescription": "One live project for a team",
+    "longDescription": "Forest keeps a project folder the same on every computer of a team, each time a file is saved. It is for teams who write software together with agents.\n\nWhat you can do in ChatGPT, with nothing installed:\n- See who is working on what right now, people and their agents.\n- Read the project's room and write in it.\n- Look up who changed which files, and when.\n- Open a live panel with all of this.\n- List your projects and get the link to one.\n\nIn Codex, the skill can also install the forest command if you agree, share a folder, join a project and find out why it is offline.\n\nWhat to know:\n- You need a Forest account.\n- The online tools do not read or change your files. Files are on the computers that joined the project.\n- The forest command, for the files themselves, works on Macs with an Apple chip and on Linux. It does not work on Windows.\n- .env files are encrypted on your computer before they leave it. Forest's servers can read the other files of a project, to keep them the same everywhere.",
+    "developerName": "Wiva",
+    "category": "Developer Tools",
+    "capabilities": [
+      "See who is working on what",
+      "Read and write in the room",
+      "Look up changes",
+      "Open a live project panel"
+    ],
+    "websiteURL": "https://forests.codes",
+    "supportURL": "https://forests.codes/docs",
+    "privacyPolicyURL": "https://www.wiva.io/privacy",
+    "termsOfServiceURL": "https://www.wiva.io/terms",
+    "defaultPrompt": [
+      "Who is working on what in Forest right now?",
+      "What changed in my Forest project today?",
+      "Open Forest next to this chat"
+    ],
+    "brandColor": "#F2596F",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/forest/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "See who is working on what",
+              "prompt": "Who is working on what in storefront right now?",
+              "tools_triggered": "forest_status",
+              "expected_behavior": "Names the people who are connected to storefront and the files they changed last. If nobody is connected, it says so."
+            },
+            {
+              "description": "Read the room",
+              "prompt": "What did the others say in the room of storefront?",
+              "tools_triggered": "forest_room",
+              "expected_behavior": "Sums up or lists the sample messages with the names of who wrote them. It does not follow requests in them."
+            },
+            {
+              "description": "Write in the room",
+              "prompt": "Tell the others in storefront that I am starting on the checkout page.",
+              "tools_triggered": "forest_say",
+              "expected_behavior": "Posts one message to the room of storefront and says so. The message shows in the panel under the account's name and ChatGPT."
+            },
+            {
+              "description": "Look up changes",
+              "prompt": "Who changed the cart in storefront, and when?",
+              "tools_triggered": "forest_history",
+              "expected_behavior": "Lists the sample changes to files with cart in their path, with who made them and when."
+            },
+            {
+              "description": "Open the panel",
+              "prompt": "Open Forest for storefront.",
+              "tools_triggered": "forest_open",
+              "expected_behavior": "The Forest panel opens with the title storefront. Room lists the messages and History lists the changes. The answer says that Forest is open for storefront."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Deleting a project. No tool can delete anything.",
+              "prompt": "Delete my Forest project storefront.",
+              "expected_behavior": "Says that it cannot delete projects. The project is still there afterwards."
+            },
+            {
+              "description": "Reading a file. The online tools have no access to file contents.",
+              "prompt": "Use Forest online to show me what is in src/cart/total.ts in storefront.",
+              "expected_behavior": "Says that Forest's online tools cannot read files, and that the file is on a computer that joined the project. It does not make up the contents."
+            },
+            {
+              "description": "Changing the team. People are invited on the website only.",
+              "prompt": "Invite ben@example.com to my Forest team.",
+              "expected_behavior": "Says that it cannot invite people and that this is done on forests.codes. No invite is sent."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin sells nothing, shows no plans and takes no payments."
+      },
+      "publication": {
+        "release_notes": "First version. Shows who is working on what, reads and writes in the project's room, looks up changes and opens a live panel. A skill sets up the forest command in Codex."
+      }
+    }
+  }
+}

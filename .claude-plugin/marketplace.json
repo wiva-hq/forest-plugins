@@ -1,0 +1,15 @@
+{
+  "name": "forest",
+  "description": "Forest for Claude",
+  "owner": {
+    "name": "Wiva",
+    "url": "https://forests.codes"
+  },
+  "plugins": [
+    {
+      "name": "forest",
+      "source": "./claude/forest",
+      "description": "See who on your team, and which of their agents, is working on what in a shared project, talk to them, and look up every change. Keeps the project the same on every computer, live."
+    }
+  ]
+}

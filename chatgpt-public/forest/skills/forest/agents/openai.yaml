@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forest"
+  short_description: "See, share or join a live project"
+  default_prompt: "Who is working on what in Forest right now?"

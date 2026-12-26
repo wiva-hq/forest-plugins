@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "forest",
+  "version": "0.1.2",
+  "description": "See who on your team, and which of their agents, is working on what in a shared project, talk to them, and look up every change. Keeps the project the same on every computer, live.",
+  "author": {
+    "name": "Wiva",
+    "url": "https://forests.codes"
+  },
+  "homepage": "https://forests.codes",
+  "license": "LicenseRef-Forest-Plugin",
+  "keywords": [
+    "sync",
+    "collaboration",
+    "agents",
+    "live"
+  ],
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json",
+      "onboardingSkill": "./skills/forest/SKILL.md",
+      "interface": {
+        "displayName": "Forest",
+        "shortDescription": "One live project for a team",
+        "longDescription": "See who on your team, and which of their agents, is working on what in a shared project, talk to them, and look up every change. Keeps the project the same on every computer, live.",
+        "developerName": "Wiva",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://forests.codes",
+        "supportURL": "https://forests.codes/docs",
+        "privacyPolicyURL": "https://www.wiva.io/privacy",
+        "termsOfServiceURL": "https://www.wiva.io/terms",
+        "defaultPrompt": [
+          "Who is working on what in Forest right now?",
+          "Open Forest next to this chat",
+          "Share this project with my team through Forest"
+        ],
+        "brandColor": "#F2596F",
+        "composerIcon": "./assets/logo.svg",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}
